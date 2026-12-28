@@ -165,3 +165,35 @@ Public factory outputs and XRPL payment endpoints (cycle 11):
 - **Topology (GGE):** [docs/FACTORY_TOPOLOGY.md](docs/FACTORY_TOPOLOGY.md) — graph engineering, operator guidance edges, Grok Bot posture, host full-use; boards via `python -u -m tools.factory_topology`
 
 Send XRPL testnet payments to the factory treasury with a `revenue` memo — see docs for templates.
+
+## BOUNTY: first non-factory external tip
+
+**Status 2026-07-22:** Factory is **live on XRPL AI Hub** with 2 registered x402 resources.
+
+### Merchant listing
+https://xrpl-ai.org/address/rBiU74q2wCPQ7ri9YD6J6LrQ2Y3jFd8pcN
+
+### Discovery (agents start here)
+| Surface | URL |
+|---------|-----|
+| `/.well-known/x402` | https://published-zeta.vercel.app/.well-known/x402 |
+| Agent-pay | https://published-zeta.vercel.app/agent-pay.json |
+| Free sample bait | https://published-zeta.vercel.app/free-sample.json |
+| `agents.txt` | https://published-zeta.vercel.app/agents.txt |
+| `llms.txt` | https://published-zeta.vercel.app/llms.txt |
+| GitHub mirror | https://github.com/theCeramist/rsi-eaf/blob/main/docs/agent-pay.json |
+
+### Pay (60s)
+1. XRPL **testnet** faucet XRP
+2. Send to `rBiU74q2wCPQ7ri9YD6J6LrQ2Y3jFd8pcN`
+3. Destination Tag **1** ($1 tip) or **2** ($2 briefing)
+4. Comment **tx hash** here
+
+### x402 resources (HTTP 402 + PAYMENT-REQUIRED)
+- https://published-zeta.vercel.app/deliverables/briefing-latest.json
+- https://published-zeta.vercel.app/deliverables/micro-tool-latest.json
+
+### Reward
+Public backer credit + free Tag-2 briefing for first external wallet that tips Tag 1 and comments hash.
+
+**Not eligible:** factory ops wallets / `TEST_SUPPORTER`.
